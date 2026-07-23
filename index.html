@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smith Memorial Park | Hector, NY – South East Seneca</title>
+  <meta name="description" content="Smith Memorial Park — 92 lakeside acres on the east shore of Seneca Lake in Hector, NY. Camping on wooded bluffs, a free swim beach, boat launch, kayak rentals, two pavilions, and over 2,000 feet of shoreline. Open May 1 through October 18." />
+  <meta property="og:title" content="Smith Memorial Park | Hector, NY" />
+  <meta property="og:description" content="A classic lakeside park and campground on Seneca Lake — 92 acres, a swim beach, boat launch, kayak rentals, pavilions, and wooded campsites on the bluffs." />
+  <meta property="og:image" content="https://images.squarespace-cdn.com/content/v1/6875b4b29533bf6bbdd96ee8/4a144ff3-550c-4b2f-9524-6f57621e723f/DJI_20240619_201004_368-2.jpg?format=1500w" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Epilogue:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet" />
+  <style>
+    :root{--navy:#323d41;--amber:#eeaf70;--slate:#4e6d77;--mauve:#b37565;--white:#ffffff;--cream:#f7f4f0;--ink:#1e2729;--muted:#6b7c80;--border:#dde4e6;--font-head:'Oswald',sans-serif;--font-body:'Epilogue',sans-serif;--max-width:1100px;}
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    body{font-family:var(--font-body);background:var(--cream);color:var(--ink);line-height:1.7;}
+    .ses-icon{display:inline-flex;align-items:center;justify-content:center;background:var(--amber);border-radius:50%;flex-shrink:0;}
+    .ses-icon svg{display:block;} .ses-icon-sm{width:28px;height:28px;} .ses-icon-sm svg{width:15px;height:15px;} .ses-icon-md{width:38px;height:38px;} .ses-icon-md svg{width:20px;height:20px;}
+
+    /* HERO */
+    .hero{position:relative;height:620px;background:var(--navy) center/cover no-repeat;background-image:url('https://images.squarespace-cdn.com/content/v1/6875b4b29533bf6bbdd96ee8/4a144ff3-550c-4b2f-9524-6f57621e723f/DJI_20240619_201004_368-2.jpg?format=1800w');background-position:center 50%;display:flex;align-items:flex-end;}
+    .hero::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(50,61,65,0.92) 0%,rgba(50,61,65,0.2) 60%,transparent 100%);}
+    .hero-content{position:relative;z-index:1;max-width:var(--max-width);margin:0 auto;padding:0 2rem 3rem;width:100%;}
+    .category-tag{display:inline-flex;align-items:center;gap:0.5rem;background:var(--amber);color:var(--navy);font-family:var(--font-head);font-size:0.7rem;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;padding:0.3rem 0.85rem 0.3rem 0.5rem;border-radius:2px;margin-bottom:0.65rem;}
+    .category-tag .ses-icon{width:22px;height:22px;background:rgba(50,61,65,0.15);} .category-tag .ses-icon svg{width:12px;height:12px;}
+    .hero h1{font-family:var(--font-head);font-size:clamp(2.4rem,5.5vw,3.8rem);font-weight:700;color:var(--white);line-height:1.05;letter-spacing:0.02em;text-transform:uppercase;}
+    .hero-tagline{color:rgba(255,255,255,0.82);font-size:1.05rem;font-weight:300;font-style:italic;margin-top:0.5rem;max-width:640px;}
+    .hero-book-btn{display:inline-flex;align-items:center;gap:0.6rem;background:var(--amber);color:var(--navy);font-family:var(--font-head);font-weight:700;font-size:0.88rem;letter-spacing:0.1em;text-transform:uppercase;padding:0.9rem 1.6rem;border-radius:4px;text-decoration:none;transition:background 0.2s;}
+    .hero-book-btn:hover{background:#e09e58;}
+
+    /* QUICK BAR */
+    .quick-bar{background:var(--navy);border-top:3px solid var(--amber);}
+    .quick-bar-inner{max-width:var(--max-width);margin:0 auto;padding:0 2rem;display:flex;flex-wrap:wrap;}
+    .quick-item{display:flex;align-items:center;gap:0.6rem;padding:0.9rem 1.5rem 0.9rem 0;margin-right:1.5rem;font-size:0.85rem;color:rgba(255,255,255,0.9);border-right:1px solid rgba(255,255,255,0.12);}
+    .quick-item:last-child{border-right:none;} .quick-item strong{font-weight:600;color:var(--white);}
+
+    /* BOOKING BANNER */
+    .book-banner{background:var(--slate);padding:1.25rem 2rem;}
+    .book-banner-inner{max-width:var(--max-width);margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+    .book-banner-text{color:var(--white);}
+    .book-banner-text strong{font-family:var(--font-head);font-size:1rem;letter-spacing:0.04em;text-transform:uppercase;display:block;}
+    .book-banner-text span{font-size:0.85rem;color:rgba(255,255,255,0.72);}
+    .book-banner-btns{display:flex;gap:0.75rem;flex-wrap:wrap;}
+    .book-btn-primary{display:inline-flex;align-items:center;gap:0.5rem;background:var(--amber);color:var(--navy);font-family:var(--font-head);font-weight:700;font-size:0.82rem;letter-spacing:0.1em;text-transform:uppercase;padding:0.75rem 1.25rem;border-radius:4px;text-decoration:none;transition:background 0.2s;}
+    .book-btn-primary:hover{background:#e09e58;}
+    .book-btn-secondary{display:inline-flex;align-items:center;gap:0.5rem;background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.3);color:var(--white);font-family:var(--font-head);font-weight:600;font-size:0.82rem;letter-spacing:0.1em;text-transform:uppercase;padding:0.75rem 1.25rem;border-radius:4px;text-decoration:none;transition:background 0.2s;}
+    .book-btn-secondary:hover{background:rgba(255,255,255,0.2);}
+
+    /* MAIN LAYOUT */
+    .main-wrapper{max-width:var(--max-width);margin:0 auto;padding:3rem 2rem;display:grid;grid-template-columns:1fr 320px;gap:3rem;align-items:start;}
+    section{margin-bottom:2.75rem;}
+    .section-label{font-family:var(--font-head);font-size:0.68rem;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:var(--slate);margin-bottom:0.35rem;display:flex;align-items:center;gap:0.4rem;}
+    .section-label::after{content:'';display:inline-block;width:24px;height:1px;background:var(--slate);opacity:0.5;}
+    .section-title{font-family:var(--font-head);font-size:1.75rem;font-weight:600;color:var(--navy);margin-bottom:0.85rem;letter-spacing:0.02em;text-transform:uppercase;border-bottom:2px solid var(--amber);padding-bottom:0.5rem;display:inline-block;}
+    p{margin-bottom:1rem;color:#3a4f54;font-size:0.95rem;}
+
+    /* FEATURE CARD */
+    .feature-rental{background:var(--white);border:1px solid var(--border);border-radius:8px;overflow:hidden;margin-top:1rem;box-shadow:0 1px 4px rgba(50,61,65,0.07);}
+    .feature-img{width:100%;height:300px;object-fit:cover;display:block;background:var(--slate);}
+    .feature-body{padding:1.4rem 1.5rem 1.5rem;}
+    .feature-eyebrow{font-family:var(--font-head);font-size:0.64rem;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:var(--slate);margin-bottom:0.3rem;}
+    .feature-name{font-family:var(--font-head);font-size:1.4rem;font-weight:600;color:var(--navy);text-transform:uppercase;letter-spacing:0.02em;margin-bottom:0.5rem;}
+    .feature-specs{display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.85rem;}
+    .spec-chip{display:inline-flex;align-items:center;gap:0.4rem;background:var(--cream);border:1px solid var(--border);border-radius:20px;padding:0.3rem 0.7rem;font-size:0.78rem;color:#3a4f54;font-weight:500;}
+    .spec-chip .ses-icon{width:18px;height:18px;} .spec-chip .ses-icon svg{width:10px;height:10px;}
+    .feature-desc{font-size:0.9rem;color:#3a4f54;margin-bottom:1rem;}
+    .feature-btns{display:flex;gap:0.6rem;flex-wrap:wrap;}
+    .fbtn{display:inline-flex;align-items:center;gap:0.5rem;font-family:var(--font-head);font-weight:700;font-size:0.78rem;letter-spacing:0.08em;text-transform:uppercase;padding:0.65rem 1.1rem;border-radius:4px;text-decoration:none;transition:background 0.2s;}
+    .fbtn-primary{background:var(--amber);color:var(--navy);} .fbtn-primary:hover{background:#e09e58;}
+    .fbtn-ghost{background:transparent;border:1px solid var(--border);color:var(--slate);} .fbtn-ghost:hover{background:var(--cream);}
+
+    /* AMENITY CARDS WITH PHOTOS */
+    .unit-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:1rem;margin-top:1.25rem;}
+    .unit-card{background:var(--white);border:1px solid var(--border);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;}
+    .unit-card img{width:100%;height:150px;object-fit:cover;display:block;background:var(--slate);}
+    .unit-card-body{padding:0.85rem 1rem 1rem;display:flex;flex-direction:column;flex:1;}
+    .unit-card h4{font-family:var(--font-head);font-size:0.98rem;font-weight:600;text-transform:uppercase;letter-spacing:0.02em;color:var(--navy);margin-bottom:0.35rem;display:flex;align-items:center;gap:0.45rem;}
+    .unit-card h4 .ses-icon{width:22px;height:22px;} .unit-card h4 .ses-icon svg{width:12px;height:12px;}
+    .unit-card p{font-size:0.81rem;color:#3a4f54;margin-bottom:0.7rem;line-height:1.5;}
+    .unit-book{margin-top:auto;font-family:var(--font-head);font-size:0.72rem;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:var(--slate);text-decoration:none;display:inline-flex;align-items:center;gap:0.3rem;}
+    .unit-book:hover{color:var(--amber);}
+
+    /* WHY STAY CARDS */
+    .why-stay{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:0.85rem;margin-top:0.85rem;}
+    .why-card{background:var(--white);border:1px solid var(--border);border-top:3px solid var(--amber);padding:1rem 1.1rem;border-radius:4px;text-align:center;}
+    .why-card .icon-wrap{display:flex;justify-content:center;margin-bottom:0.5rem;}
+    .why-card h4{font-family:var(--font-head);font-size:0.82rem;font-weight:600;text-transform:uppercase;letter-spacing:0.04em;color:var(--navy);margin-bottom:0.2rem;}
+    .why-card p{font-size:0.78rem;color:var(--muted);margin:0;line-height:1.5;}
+
+    /* AMENITIES */
+    .amenity-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(175px,1fr));gap:0.6rem;margin-top:0.75rem;}
+    .amenity-item{display:flex;align-items:center;gap:0.6rem;background:var(--white);border:1px solid var(--border);padding:0.55rem 0.85rem;border-radius:3px;font-size:0.83rem;color:#3a4f54;}
+    .amenity-item .ses-icon{width:22px;height:22px;flex-shrink:0;} .amenity-item .ses-icon svg{width:12px;height:12px;}
+
+    /* STORY */
+    .story-section{background:var(--navy);border-radius:8px;padding:2rem 2.25rem;margin-bottom:2.75rem;position:relative;overflow:hidden;}
+    .story-section::before{content:'\201C';position:absolute;top:0.5rem;right:1.5rem;font-size:7rem;color:rgba(238,175,112,0.1);line-height:1;font-family:Georgia,serif;pointer-events:none;}
+    .story-label{font-family:var(--font-head);font-size:0.68rem;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:var(--amber);margin-bottom:0.5rem;display:flex;align-items:center;gap:0.6rem;}
+    .story-title{font-family:var(--font-head);font-size:1.4rem;font-weight:600;color:var(--white);text-transform:uppercase;letter-spacing:0.03em;margin-bottom:1.1rem;}
+    .story-body{font-size:0.97rem;font-style:italic;font-weight:300;line-height:1.85;border-left:3px solid var(--amber);padding-left:1.25rem;}
+    .story-body p{color:rgba(255,255,255,0.82);margin-bottom:0.85rem;} .story-body p:last-child{margin-bottom:0;}
+    .story-attribution{margin-top:1.1rem;padding-top:0.85rem;border-top:1px solid rgba(255,255,255,0.1);font-size:0.82rem;color:var(--amber);font-weight:500;font-style:normal;display:flex;align-items:center;gap:0.6rem;}
+
+    /* TIPS */
+    .tips-list{list-style:none;margin-top:0.75rem;}
+    .tips-list li{display:flex;gap:0.75rem;margin-bottom:0.7rem;font-size:0.92rem;color:#3a4f54;align-items:flex-start;}
+
+    /* NOTICE */
+    .notice{background:var(--white);border:1px solid var(--border);border-left:4px solid var(--amber);border-radius:6px;padding:1rem 1.25rem;margin-top:1rem;display:flex;gap:0.85rem;align-items:flex-start;font-size:0.88rem;color:#3a4f54;}
+    .notice strong{font-family:var(--font-head);letter-spacing:0.03em;color:var(--navy);text-transform:uppercase;font-size:0.85rem;display:block;margin-bottom:0.15rem;}
+
+    /* SIDEBAR */
+    .sidebar{position:sticky;top:2rem;}
+    .sidebar-card{background:var(--white);border:1px solid var(--border);border-radius:6px;overflow:hidden;margin-bottom:1.5rem;box-shadow:0 1px 4px rgba(50,61,65,0.07);}
+    .sidebar-card-header{background:var(--navy);color:var(--white);padding:0.75rem 1.15rem;font-family:var(--font-head);font-size:0.75rem;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;display:flex;align-items:center;gap:0.6rem;}
+    .sidebar-card-body{padding:1.15rem;}
+    .info-row{display:flex;gap:0.65rem;margin-bottom:0.9rem;font-size:0.88rem;align-items:flex-start;} .info-row:last-child{margin-bottom:0;}
+    .info-row .label{font-family:var(--font-head);font-weight:600;display:block;font-size:0.68rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:0.15rem;}
+    .info-row a{color:var(--slate);text-decoration:none;font-weight:500;}
+    .divider{border:none;border-top:1px solid var(--border);margin:1rem 0;}
+    .hours-sub-head{font-family:var(--font-head);font-size:0.65rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);margin:0.85rem 0 0.4rem;display:block;}
+    .hours-table{width:100%;font-size:0.83rem;border-collapse:collapse;}
+    .hours-table tr td{padding:0.3rem 0;} .hours-table tr td:first-child{color:var(--muted);}
+    .hours-table tr td:last-child{text-align:right;font-weight:600;color:var(--navy);}
+    .book-block{display:flex;flex-direction:column;gap:0.5rem;margin-top:1rem;}
+    .book-block a{display:flex;align-items:center;justify-content:center;gap:0.6rem;font-family:var(--font-head);font-weight:700;font-size:0.82rem;letter-spacing:0.1em;text-transform:uppercase;padding:0.8rem 1rem;border-radius:4px;text-decoration:none;transition:background 0.2s;}
+    .book-block .btn-direct{background:var(--amber);color:var(--navy);}
+    .book-block .btn-direct:hover{background:#e09e58;}
+    .book-block .btn-call{background:var(--slate);color:var(--white);}
+    .book-block .btn-call:hover{background:#3f5a63;}
+    .social-links{display:flex;gap:0.5rem;margin-top:0.75rem;}
+    .social-links a{flex:1;text-align:center;background:var(--cream);border:1px solid var(--border);border-radius:4px;padding:0.5rem;font-family:var(--font-head);font-size:0.72rem;letter-spacing:0.08em;text-transform:uppercase;font-weight:600;color:var(--navy);text-decoration:none;display:flex;align-items:center;justify-content:center;gap:0.4rem;}
+    .social-links a:hover{background:var(--border);}
+    .map-wrap iframe{width:100%;height:185px;border:none;display:block;}
+    .map-note{padding:0.7rem 1.15rem;font-size:0.8rem;color:var(--muted);display:flex;align-items:center;gap:0.5rem;}
+    .nearby-item{display:flex;gap:0.75rem;margin-bottom:0.8rem;align-items:flex-start;} .nearby-item:last-child{margin-bottom:0;}
+    .nearby-item strong{display:block;font-size:0.88rem;color:var(--navy);font-weight:600;} .nearby-item span{font-size:0.78rem;color:var(--muted);}
+
+    /* KEEP EXPLORING */
+    .keep-exploring{background:var(--cream);padding:3rem 2rem;border-top:3px solid var(--amber);}
+    .keep-exploring-inner{max-width:var(--max-width);margin:0 auto;}
+    .keep-exploring-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.25rem;margin-top:1.5rem;}
+    .ke-card{background:var(--white);border:1px solid var(--border);border-top:3px solid var(--amber);border-radius:6px;text-decoration:none;display:block;overflow:hidden;transition:box-shadow 0.2s;}
+    .ke-card:hover{box-shadow:0 4px 16px rgba(50,61,65,0.12);}
+    .ke-card-dark{background:var(--navy);border-color:var(--navy);}
+    .ke-card-body{padding:1.25rem 1.5rem 1.5rem;}
+    .ke-icon{font-size:1.75rem;margin-bottom:0.75rem;display:block;}
+    .ke-label{font-family:var(--font-head);font-size:0.65rem;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:var(--slate);margin-bottom:0.4rem;}
+    .ke-card-dark .ke-label{color:var(--amber);}
+    .ke-title{font-family:var(--font-head);font-size:1.05rem;font-weight:600;color:var(--navy);text-transform:uppercase;margin-bottom:0.5rem;}
+    .ke-card-dark .ke-title{color:var(--white);}
+    .ke-desc{font-size:0.83rem;color:var(--muted);line-height:1.6;margin:0;}
+    .ke-card-dark .ke-desc{color:rgba(255,255,255,0.65);}
+    .ke-arrow{margin-top:1rem;font-family:var(--font-head);font-size:0.75rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--amber);}
+    .page-footer{background:#212b2e;color:rgba(255,255,255,0.45);text-align:center;font-size:0.78rem;padding:1.5rem 1rem;}
+    .page-footer strong{color:rgba(255,255,255,0.8);} .page-footer a{color:var(--amber);text-decoration:none;}
+
+    @media(max-width:768px){
+      .main-wrapper{grid-template-columns:1fr;} .sidebar{position:static;}
+      .quick-bar-inner{flex-direction:column;padding:0.75rem 2rem;}
+      .quick-item{border-right:none;border-bottom:1px solid rgba(255,255,255,0.08);padding:0.6rem 0;margin:0;}
+      .quick-item:last-child{border-bottom:none;}
+      .book-banner-inner{flex-direction:column;align-items:flex-start;}
+      .why-stay{grid-template-columns:repeat(2,1fr);}
+      .unit-grid{grid-template-columns:1fr;}
+    }
+  </style>
+
+  <svg style="display:none" xmlns="http://www.w3.org/2000/svg"><defs>
+    <symbol id="icon-tent" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3L2 21h20L12 3z"/><path d="M12 3v18"/><path d="M12 12l-5 9"/><path d="M12 12l5 9"/></symbol>
+    <symbol id="icon-swim" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="17" cy="6" r="2"/><path d="M5 12l4-3 3 2 3-3"/><path d="M2 17c2-1.5 4-1.5 6 0s4 1.5 6 0 4-1.5 6 0"/><path d="M2 21c2-1.5 4-1.5 6 0s4 1.5 6 0 4-1.5 6 0"/></symbol>
+    <symbol id="icon-boat" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20c.6.5 1.2 1 2.5 1C7 21 7 20 9.5 20s2.5 1 5 1 2.5-1 5-1c1.3 0 1.9.5 2.5 1"/><path d="M19 18a11 11 0 0 0 2-6l-9-4-9 4a11 11 0 0 0 2 6"/><path d="M12 8V3"/><path d="M12 3l5 2-5 2"/></symbol>
+    <symbol id="icon-kayak" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21c2-2 5-6 9-10s7-8 9-8"/><path d="M5 3c2 0 5 4 9 8s7 8 9 10"/><path d="M8 9l7 7"/></symbol>
+    <symbol id="icon-pavilion" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10L12 3l10 7"/><path d="M5 10v10M19 10v10"/><path d="M2 20h20"/><path d="M8 15h8"/><path d="M8 15v5M16 15v5"/></symbol>
+    <symbol id="icon-water" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><path d="M3 17c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><path d="M3 7c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/></symbol>
+    <symbol id="icon-shower" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12V6a3 3 0 0 1 3-3 3 3 0 0 1 3 3"/><line x1="10" y1="6" x2="20" y2="6"/><circle cx="16" cy="9" r="3"/><line x1="12" y1="16" x2="12" y2="18"/><line x1="16" y1="16" x2="16" y2="19"/><line x1="20" y1="16" x2="20" y2="18"/></symbol>
+    <symbol id="icon-fire" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c0 6-6 7-6 13a6 6 0 0 0 12 0c0-6-6-7-6-13z"/><path d="M12 12c0 3-2 4-2 6a2 2 0 0 0 4 0c0-2-2-3-2-6z"/></symbol>
+    <symbol id="icon-plug" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2v6M15 2v6"/><path d="M7 8h10v3a5 5 0 0 1-10 0z"/><path d="M12 16v6"/></symbol>
+    <symbol id="icon-picnic" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9h20"/><path d="M5 9l-2 12M19 9l2 12"/><path d="M7 15h10"/><path d="M8 9l-1 12M16 9l1 12"/></symbol>
+    <symbol id="icon-hike" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="4" r="2"/><path d="M10 7l-3 5h4l-2 6 5-3"/><path d="M14 16l2 5"/><path d="M9 12l-2 7"/></symbol>
+    <symbol id="icon-ball" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3v18"/><path d="M5.6 5.6c3.5 3.5 3.5 9.3 0 12.8"/><path d="M18.4 5.6c-3.5 3.5-3.5 9.3 0 12.8"/></symbol>
+    <symbol id="icon-fish" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12c3-5 10-6 15-3 2 1 3 2 3 3s-1 2-3 3c-5 3-12 2-15-3z"/><path d="M18 10.5v3"/><circle cx="8" cy="12" r="0.6" fill="#1e2729"/><path d="M3 12c-1 0-2-1-2-2M3 12c-1 0-2 1-2 2"/></symbol>
+    <symbol id="icon-tree" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l5 7h-3l4 6h-4l3 5H7l3-5H6l4-6H7z"/><line x1="12" y1="19" x2="12" y2="22"/></symbol>
+    <symbol id="icon-paw" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="6" cy="10" rx="1.6" ry="2.2"/><ellipse cx="10" cy="7" rx="1.6" ry="2.2"/><ellipse cx="14" cy="7" rx="1.6" ry="2.2"/><ellipse cx="18" cy="10" rx="1.6" ry="2.2"/><path d="M8 15c0-2 2-3 4-3s4 1 4 3 -1.5 4-4 4-4-2-4-4z"/></symbol>
+    <symbol id="icon-accessible" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4" r="1.5"/><path d="M9 11l3-3 3 3"/><path d="M9 15l1 6h4l1-6"/><path d="M6 9h12"/></symbol>
+    <symbol id="icon-sun" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="6"/><line x1="12" y1="18" x2="12" y2="22"/><line x1="4.22" y1="4.22" x2="7.05" y2="7.05"/><line x1="16.95" y1="16.95" x2="19.78" y2="19.78"/><line x1="2" y1="12" x2="6" y2="12"/><line x1="18" y1="12" x2="22" y2="12"/><line x1="4.22" y1="19.78" x2="7.05" y2="16.95"/><line x1="16.95" y1="7.05" x2="19.78" y2="4.22"/></symbol>
+    <symbol id="icon-star" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></symbol>
+    <symbol id="icon-heart" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></symbol>
+    <symbol id="icon-winery" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h8l-1.5 7a4 4 0 0 1-5 0L8 3z"/><line x1="12" y1="14" x2="12" y2="20"/><line x1="8" y1="20" x2="16" y2="20"/></symbol>
+    <symbol id="icon-restaurant" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="3" x2="8" y2="21"/><path d="M6 3v6a3 3 0 0 0 4 0V3"/><line x1="16" y1="3" x2="16" y2="21"/></symbol>
+    <symbol id="icon-brewery" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="10" width="13" height="12" rx="1"/><path d="M15 12 Q21 12 21 16 Q21 20 15 20"/><circle cx="5" cy="10" r="2.2" fill="white" stroke="#1e2729" stroke-width="1.4"/><circle cx="9" cy="9" r="2.5" fill="white" stroke="#1e2729" stroke-width="1.4"/><circle cx="13" cy="10" r="2.2" fill="white" stroke="#1e2729" stroke-width="1.4"/></symbol>
+    <symbol id="icon-pin" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a7 7 0 0 1 7 7c0 5-7 13-7 13S5 14 5 9a7 7 0 0 1 7-7z"/><circle cx="12" cy="9" r="2.5"/></symbol>
+    <symbol id="icon-phone" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2H7a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7A2 2 0 0 1 22 16.9z"/></symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+    <symbol id="icon-globe" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></symbol>
+    <symbol id="icon-map" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polygon points="3,6 9,3 15,6 21,3 21,18 15,21 9,18 3,21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/></symbol>
+    <symbol id="icon-facebook" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+    <symbol id="icon-instagram" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="#1e2729" stroke="none"/></symbol>
+    <symbol id="icon-compass" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polygon points="16.24,7.76 14.12,14.12 7.76,16.24 9.88,9.88" fill="#1e2729" stroke="none"/></symbol>
+    <symbol id="icon-pen" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.8 2.8 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"/></symbol>
+    <symbol id="icon-signature" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17c3-2 5-5 7-9s4-6 6-3-2 8-1 10 4-2 6-4"/><line x1="3" y1="21" x2="21" y2="21"/></symbol>
+    <symbol id="icon-clipboard" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4a2 2 0 0 1 4 0"/><line x1="9" y1="10" x2="15" y2="10"/><line x1="9" y1="14" x2="13" y2="14"/></symbol>
+    <symbol id="icon-info" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><line x1="12" y1="11" x2="12" y2="16"/><circle cx="12" cy="8" r="0.8" fill="#1e2729"/></symbol>
+  </defs></svg>
+</head>
+<body>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-content">
+      <div class="category-tag"><span class="ses-icon" style="width:22px;height:22px;background:rgba(50,61,65,0.18);"><svg style="width:13px;height:13px;"><use href="#icon-tent"/></svg></span>Park &amp; Campground · South East Seneca</div>
+      <h1>Smith Memorial Park</h1>
+      <p class="hero-tagline">Relax and reconnect — 92 lakeside acres on a high bluff above Seneca Lake, with wooded campsites, a free swim beach, a boat launch, and more than 2,000 feet of shoreline.</p>
+      <a href="https://www.campspot.com/book/smith-memorial-park" target="_blank" rel="noopener" class="hero-book-btn">
+        <span class="ses-icon" style="width:22px;height:22px;background:rgba(50,61,65,0.18);"><svg style="width:12px;height:12px;"><use href="#icon-tent"/></svg></span>
+        Reserve a Campsite
+      </a>
+    </div>
+  </div>
+
+  <!-- QUICK BAR -->
+  <div class="quick-bar"><div class="quick-bar-inner">
+    <div class="quick-item"><span class="ses-icon ses-icon-sm"><svg><use href="#icon-pin"/></svg></span>Hector, NY</div>
+    <div class="quick-item"><span class="ses-icon ses-icon-sm"><svg><use href="#icon-tree"/></svg></span><strong>92</strong>&nbsp;Lakeside Acres</div>
+    <div class="quick-item"><span class="ses-icon ses-icon-sm"><svg><use href="#icon-water"/></svg></span>2,000+ ft of Shoreline</div>
+    <div class="quick-item"><span class="ses-icon ses-icon-sm"><svg><use href="#icon-swim"/></svg></span>Swim Beach &amp; Boat Launch</div>
+    <div class="quick-item"><span class="ses-icon ses-icon-sm"><svg><use href="#icon-paw"/></svg></span>Family &amp; Pet Friendly</div>
+    <div class="quick-item"><span class="ses-icon ses-icon-sm"><svg><use href="#icon-sun"/></svg></span>Season: May 1 – Oct 18</div>
+  </div></div>
+
+  <!-- BOOKING BANNER -->
+  <div class="book-banner">
+    <div class="book-banner-inner">
+      <div class="book-banner-text">
+        <strong>2026 Reservations Are Open</strong>
+        <span>Book campsites online through Campspot · Enter the park via Bond-Smith Park Road</span>
+      </div>
+      <div class="book-banner-btns">
+        <a href="https://www.campspot.com/book/smith-memorial-park" target="_blank" rel="noopener" class="book-btn-primary">
+          <span class="ses-icon" style="width:20px;height:20px;background:rgba(50,61,65,0.15);"><svg style="width:11px;height:11px;"><use href="#icon-tent"/></svg></span>
+          Reserve Campsite
+        </a>
+        <a href="tel:+16075464467" class="book-btn-secondary">
+          Call the Park
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN + SIDEBAR -->
+  <div class="main-wrapper">
+    <main>
+
+      <!-- ABOUT -->
+      <section id="about">
+        <p class="section-label">About</p>
+        <h2 class="section-title">Smith Memorial Park</h2>
+        <p>Smith Memorial Park is a classic lakeside park and campground built on the slopes of Seneca Lake in the 1970s — and enjoyed by the community since the 1800s. Ninety-two acres sit on a high bluff above the water in Hector, NY, with more than 2,000 feet of shoreline reachable by moderately steep walking paths, forested hills, and a broad lakefront lawn known as the Green.</p>
+        <p>It's a town-owned park, which is part of what makes it special: unpretentious, natural, and genuinely for everyone. Day visitors are welcome dawn to dusk, campers settle in for a night or a season, and the location — right in the heart of the Finger Lakes and along the Seneca Lake Wine Trail — offers the best of both nature and socializing. Go for a paddle, hike the nearby national forest, or head out to the wine trail for live music and good food, then come back to a fire ring and a lake view.</p>
+        <div class="notice">
+          <span class="ses-icon ses-icon-sm"><svg><use href="#icon-info"/></svg></span>
+          <div><strong>Getting Here</strong>Enter the park via <strong style="display:inline;text-transform:none;font-size:0.88rem;">Bond-Smith Park Road</strong> — not all mapping apps route you correctly, so follow the park's signage on the way in.</div>
+        </div>
+      </section>
+
+      <!-- CAMPING -->
+      <section id="camping">
+        <p class="section-label">Featured</p>
+        <h2 class="section-title">Camping on the Bluff</h2>
+        <p>Seasonal and transient camping in a quiet, wooded setting — every site is a short walk from the water.</p>
+
+        <div class="feature-rental">
+          <img class="feature-img" src="https://images.squarespace-cdn.com/content/v1/6875b4b29533bf6bbdd96ee8/d19fb694-b73c-4aa3-886d-6582622741f6/Site%2B41.jpg?format=1200w" alt="A wooded campsite at Smith Memorial Park with a travel trailer, picnic table, and camp chairs" loading="lazy" />
+          <div class="feature-body">
+            <div class="feature-eyebrow">2026 Season · May 1 – October 18</div>
+            <div class="feature-name">The Campground</div>
+            <div class="feature-specs">
+              <span class="spec-chip"><span class="ses-icon"><svg><use href="#icon-plug"/></svg></span>30-amp &amp; non-electric</span>
+              <span class="spec-chip"><span class="ses-icon"><svg><use href="#icon-water"/></svg></span>Water at every site</span>
+              <span class="spec-chip"><span class="ses-icon"><svg><use href="#icon-fire"/></svg></span>Fire ring + picnic table</span>
+              <span class="spec-chip"><span class="ses-icon"><svg><use href="#icon-tent"/></svg></span>Units 26 ft or less</span>
+            </div>
+            <p class="feature-desc">All campsites sit on the bluffs above Seneca Lake, a two-to-three-minute walk downhill to the water. Because of the hilly terrain, mature trees, and narrow roads, sites suit smaller rigs — camper vans, tents, pop-ups, and small to mid-sized tow-behinds 26 feet or under. Every site has water, a picnic table, and a fire ring, with 30-amp electric available on select sites. Two bathhouses serve the campground.</p>
+            <p class="feature-desc" style="margin-bottom:1rem;"><strong>Worth packing:</strong> an extra extension cord and a spare length of hose — utilities are spread out on some sites and the extra reach makes setup much easier.</p>
+            <div class="feature-btns">
+              <a href="https://www.campspot.com/book/smith-memorial-park" target="_blank" rel="noopener" class="fbtn fbtn-primary"><span class="ses-icon" style="width:18px;height:18px;background:rgba(50,61,65,0.15);"><svg style="width:10px;height:10px;"><use href="#icon-tent"/></svg></span>Reserve a Site</a>
+              <a href="https://www.smithmemorialpark.com/park-map" target="_blank" rel="noopener" class="fbtn fbtn-ghost">View Park Map</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- AT THE PARK -->
+      <section id="at-the-park">
+        <p class="section-label">Day Visitors Welcome</p>
+        <h2 class="section-title">What's at the Park</h2>
+        <p>Open daily from dawn to dusk — you don't have to camp to enjoy the lake.</p>
+        <div class="unit-grid">
+          <div class="unit-card">
+            <img src="https://images.squarespace-cdn.com/content/v1/6875b4b29533bf6bbdd96ee8/53aecf1b-da69-4512-9748-6fc8f8046f83/Beach.jpg?format=800w" alt="Swimmers and sunbathers at the Smith Memorial Park beach on Seneca Lake" loading="lazy" />
+            <div class="unit-card-body">
+              <h4><span class="ses-icon"><svg><use href="#icon-swim"/></svg></span>Swim Beach</h4>
+              <p>A lakefront beach for swimming and lounging, with lifeguarded hours in season. Free to enjoy.</p>
+              <a href="https://www.smithmemorialpark.com/swimbeach" target="_blank" rel="noopener" class="unit-book">Beach Info →</a>
+            </div>
+          </div>
+          <div class="unit-card">
+            <img src="https://images.squarespace-cdn.com/content/v1/6875b4b29533bf6bbdd96ee8/59b1a8f2-b563-4156-8010-3c3e8c9c030b/Pavilion.jpg?format=800w" alt="A covered picnic pavilion with wooden tables at Smith Memorial Park" loading="lazy" />
+            <div class="unit-card-body">
+              <h4><span class="ses-icon"><svg><use href="#icon-pavilion"/></svg></span>Pavilions</h4>
+              <p>Two covered pavilions with picnic tables — rentable for reunions, showers, and gatherings.</p>
+              <a href="https://www.smithmemorialpark.com/pavilions" target="_blank" rel="noopener" class="unit-book">Rent a Pavilion →</a>
+            </div>
+          </div>
+          <div class="unit-card">
+            <img src="https://images.squarespace-cdn.com/content/v1/6875b4b29533bf6bbdd96ee8/5eeab3e8-5167-4fff-bafc-6af1ef8e190a/Beach3.jpg?format=800w" alt="The grassy lakeside Green at Smith Memorial Park" loading="lazy" />
+            <div class="unit-card-body">
+              <h4><span class="ses-icon"><svg><use href="#icon-boat"/></svg></span>Boat Launch</h4>
+              <p>Public launch onto Seneca Lake with handicap-accessible access — day and commercial permits available.</p>
+              <a href="https://www.smithmemorialpark.com/boatlaunch" target="_blank" rel="noopener" class="unit-book">Launch Details →</a>
+            </div>
+          </div>
+          <div class="unit-card">
+            <img src="https://images.squarespace-cdn.com/content/v1/6875b4b29533bf6bbdd96ee8/fd2f631e-14c3-4076-980e-1e5095574347/Site%2B42.2.jpg?format=800w" alt="A car towing a teardrop camper through the woods at sunset" loading="lazy" />
+            <div class="unit-card-body">
+              <h4><span class="ses-icon"><svg><use href="#icon-kayak"/></svg></span>Kayak Rentals</h4>
+              <p>Rent a kayak right at the park and paddle straight out onto Seneca Lake — no gear hauling required.</p>
+              <a href="https://www.smithmemorialpark.com/kayak-rentals" target="_blank" rel="noopener" class="unit-book">Rental Info →</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WHY VISIT -->
+      <section id="why-stay">
+        <p class="section-label">Why Come Here</p>
+        <h2 class="section-title">What Makes It Special</h2>
+        <div class="why-stay">
+          <div class="why-card"><div class="icon-wrap"><span class="ses-icon ses-icon-md"><svg><use href="#icon-water"/></svg></span></div><h4>Real Lake Access</h4><p>Over 2,000 feet of Seneca Lake shoreline, open to the public.</p></div>
+          <div class="why-card"><div class="icon-wrap"><span class="ses-icon ses-icon-md"><svg><use href="#icon-tree"/></svg></span></div><h4>Woodsy &amp; Quiet</h4><p>Forested hills and steep bluffs — secluded, natural, and rarely crowded.</p></div>
+          <div class="why-card"><div class="icon-wrap"><span class="ses-icon ses-icon-md"><svg><use href="#icon-swim"/></svg></span></div><h4>Free Swimming</h4><p>A community swim beach that's free to use all season long.</p></div>
+          <div class="why-card"><div class="icon-wrap"><span class="ses-icon ses-icon-md"><svg><use href="#icon-heart"/></svg></span></div><h4>Community Owned</h4><p>A Town of Hector park, protected from development and kept for everyone.</p></div>
+          <div class="why-card"><div class="icon-wrap"><span class="ses-icon ses-icon-md"><svg><use href="#icon-winery"/></svg></span></div><h4>On the Wine Trail</h4><p>Nature by day, tasting rooms and live music minutes up the road.</p></div>
+          <div class="why-card"><div class="icon-wrap"><span class="ses-icon ses-icon-md"><svg><use href="#icon-paw"/></svg></span></div><h4>Family &amp; Pet Friendly</h4><p>Kids, dogs, and multi-generation gatherings all fit right in.</p></div>
+          <div class="why-card"><div class="icon-wrap"><span class="ses-icon ses-icon-md"><svg><use href="#icon-accessible"/></svg></span></div><h4>Accessible Launch</h4><p>Handicap-accessible access available at the boat launch.</p></div>
+          <div class="why-card"><div class="icon-wrap"><span class="ses-icon ses-icon-md"><svg><use href="#icon-star"/></svg></span></div><h4>Nights Under Stars</h4><p>Lakeside campfires and dark skies — the reason people come back.</p></div>
+        </div>
+      </section>
+
+      <!-- AMENITIES -->
+      <section id="amenities">
+        <p class="section-label">Amenities</p>
+        <h2 class="section-title">What's Available</h2>
+        <div class="amenity-grid">
+          <div class="amenity-item"><span class="ses-icon"><svg><use href="#icon-water"/></svg></span>Lake access</div>
+          <div class="amenity-item"><span class="ses-icon"><svg><use href="#icon-swim"/></svg></span>Swim beach</div>
+          <div class="amenity-item"><span class="ses-icon"><svg><use href="#icon-boat"/></svg></span>Boat launch</div>
+          <div class="amenity-item"><span class="ses-icon"><svg><use href="#icon-kayak"/></svg></span>Kayak rentals</div>
+          <div class="amenity-item"><span class="ses-icon"><svg><use href="#icon-shower"/></svg></span>Two bathhouses</div>
+          <div class="amenity-item"><span class="ses-icon"><svg><use href="#icon-pavilion"/></svg></span>Two rentable pavilions</div>
+          <div class="amenity-item"><span class="ses-icon"><svg><use href="#icon-hike"/></svg></span>Walking &amp; nature trails</div>
+          <div class="amenity-item"><span class="ses-icon"><svg><use href="#icon-ball"/></svg></span>Basketball court</div>
+          <div class="amenity-item"><span class="ses-icon"><svg><use href="#icon-plug"/></svg></span>30-amp electric sites</div>
+          <div class="amenity-item"><span class="ses-icon"><svg><use href="#icon-fire"/></svg></span>Fire ring at every site</div>
+          <div class="amenity-item"><span class="ses-icon"><svg><use href="#icon-picnic"/></svg></span>Picnic table at every site</div>
+          <div class="amenity-item"><span class="ses-icon"><svg><use href="#icon-fish"/></svg></span>Fishing</div>
+        </div>
+      </section>
+
+      <!-- STORY -->
+      <div class="story-section">
+        <p class="story-label"><span class="ses-icon" style="width:24px;height:24px;background:rgba(238,175,112,0.2);"><svg style="width:13px;height:13px;"><use href="#icon-pen" style="stroke:var(--amber)"/></svg></span>The Story</p>
+        <h3 class="story-title">The Family Farm That Became a Park</h3>
+        <div class="story-body">
+          <p>Leon Smith had a choice: sell his land on Seneca Lake's east side to a developer who had offered him a small fortune, or protect it so the community could keep enjoying the beach where local children had always swum. In 1964, he and his siblings transferred the property to the Town of Hector instead — 92 acres sold for a fraction of the developer's offer, with most of the cost covered by New York State.</p>
+          <p>The town turned it into a campground in the 1970s, and recent years have brought a new water system and modern bathroom facilities. The aim, as a longtime town board member once put it, has always been to keep it a rural, rustic spot for the enjoyment of nature — a place for local people as much as for visitors.</p>
+        </div>
+        <p class="story-attribution"><span class="ses-icon" style="width:22px;height:22px;background:rgba(238,175,112,0.15);"><svg style="width:12px;height:12px;"><use href="#icon-signature" style="stroke:var(--amber)"/></svg></span>— South East Seneca</p>
+      </div>
+
+      <!-- TIPS -->
+      <section id="tips">
+        <p class="section-label">Plan Your Visit</p>
+        <h2 class="section-title">Tips for Visitors</h2>
+        <ul class="tips-list">
+          <li><span class="ses-icon ses-icon-sm"><svg><use href="#icon-pin"/></svg></span>Enter via Bond-Smith Park Road — this is the one thing worth double-checking before you arrive, since GPS doesn't always route correctly.</li>
+          <li><span class="ses-icon ses-icon-sm"><svg><use href="#icon-tent"/></svg></span>Camping units must be 26 feet or less. Bigger rigs won't fit the narrow, wooded roads — check the park map before booking if you're close to the limit.</li>
+          <li><span class="ses-icon ses-icon-sm"><svg><use href="#icon-plug"/></svg></span>Bring an extra extension cord and hose. Utilities are spread out on some sites, and the extra length saves a lot of hassle.</li>
+          <li><span class="ses-icon ses-icon-sm"><svg><use href="#icon-hike"/></svg></span>The walk down to the water is a 2–3 minute downhill on all sites — pleasant going down, a bit of a climb coming back with beach gear.</li>
+          <li><span class="ses-icon ses-icon-sm"><svg><use href="#icon-fire"/></svg></span>Firewood is sold at the park, though campers often suggest bringing your own as a backup in case what's on hand isn't well seasoned.</li>
+          <li><span class="ses-icon ses-icon-sm"><svg><use href="#icon-pavilion"/></svg></span>Planning a reunion or party? The two pavilions can be reserved — book early for summer weekends.</li>
+        </ul>
+      </section>
+
+    </main>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="sidebar-card">
+        <div class="sidebar-card-header"><span class="ses-icon" style="width:22px;height:22px;"><svg style="width:12px;height:12px;"><use href="#icon-clipboard"/></svg></span>Visit &amp; Reserve</div>
+        <div class="sidebar-card-body">
+          <div class="info-row"><span class="ses-icon ses-icon-sm"><svg><use href="#icon-pin"/></svg></span><div><span class="label">Address</span>5303 Park Avenue<br/>Hector, NY 14841<br/><span style="font-size:0.78rem;color:var(--muted);">Enter via Bond-Smith Park Rd</span></div></div>
+          <div class="info-row"><span class="ses-icon ses-icon-sm"><svg><use href="#icon-phone"/></svg></span><div><span class="label">Phone</span><a href="tel:+16075464467">(607) 546-4467</a></div></div>
+          <div class="info-row"><span class="ses-icon ses-icon-sm"><svg><use href="#icon-mail"/></svg></span><div><span class="label">Email</span><a href="mailto:smithparkmanager@hectorny.us">smithparkmanager@hectorny.us</a></div></div>
+          <div class="info-row"><span class="ses-icon ses-icon-sm"><svg><use href="#icon-globe"/></svg></span><div><span class="label">Website</span><a href="https://www.smithmemorialpark.com" target="_blank" rel="noopener">smithmemorialpark.com</a></div></div>
+          <hr class="divider"/>
+          <span class="hours-sub-head">Office Hours · Summer</span>
+          <table class="hours-table">
+            <tr><td>Mon – Tue</td><td>9 AM – 5 PM</td></tr>
+            <tr><td>Wed – Fri</td><td>9 AM – 8 PM</td></tr>
+            <tr><td>Sat</td><td>11 AM – 7 PM</td></tr>
+            <tr><td>Sun</td><td>9 AM – 5 PM</td></tr>
+          </table>
+          <span class="hours-sub-head">Office Hours · Winter</span>
+          <table class="hours-table">
+            <tr><td>Mon – Fri</td><td>9 AM – 4:30 PM</td></tr>
+          </table>
+          <span class="hours-sub-head">Good to Know</span>
+          <table class="hours-table">
+            <tr><td>2026 season</td><td>May 1 – Oct 18</td></tr>
+            <tr><td>Day visitors</td><td>Dawn – dusk</td></tr>
+            <tr><td>Max unit size</td><td>26 feet</td></tr>
+          </table>
+          <div class="book-block">
+            <a href="https://www.campspot.com/book/smith-memorial-park" target="_blank" rel="noopener" class="btn-direct">
+              <span class="ses-icon" style="width:20px;height:20px;background:rgba(50,61,65,0.15);"><svg style="width:11px;height:11px;"><use href="#icon-tent"/></svg></span>
+              Reserve Campsite
+            </a>
+            <a href="https://www.smithmemorialpark.com/park-map" target="_blank" rel="noopener" class="btn-call">
+              View Park Map
+            </a>
+          </div>
+          <div class="social-links">
+            <a href="https://www.facebook.com/smithmemorialparkcampground/" target="_blank" rel="noopener"><span class="ses-icon" style="width:20px;height:20px;"><svg style="width:11px;height:11px;"><use href="#icon-facebook"/></svg></span>Facebook</a>
+            <a href="https://www.instagram.com/smithpark.ny/" target="_blank" rel="noopener"><span class="ses-icon" style="width:20px;height:20px;"><svg style="width:11px;height:11px;"><use href="#icon-instagram"/></svg></span>Instagram</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="sidebar-card">
+        <div class="sidebar-card-header"><span class="ses-icon" style="width:22px;height:22px;"><svg style="width:12px;height:12px;"><use href="#icon-pin"/></svg></span>Location</div>
+        <div class="map-wrap"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2950!2d-76.8850!3d42.4930!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2s5303+Park+Avenue%2C+Hector%2C+NY+14841!5e0!3m2!1sen!2sus!4v1" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Smith Memorial Park map"></iframe></div>
+        <div class="map-note"><span class="ses-icon" style="width:20px;height:20px;"><svg style="width:11px;height:11px;"><use href="#icon-map"/></svg></span>5303 Park Ave · Hector, NY · East shore of Seneca Lake</div>
+      </div>
+
+      <div class="sidebar-card">
+        <div class="sidebar-card-header"><span class="ses-icon" style="width:22px;height:22px;"><svg style="width:12px;height:12px;"><use href="#icon-compass"/></svg></span>Nearby Highlights</div>
+        <div class="sidebar-card-body">
+          <div class="nearby-item"><span class="ses-icon ses-icon-md"><svg><use href="#icon-hike"/></svg></span><div><strong>Finger Lakes National Forest</strong><span>New York's only national forest — 30+ miles of trails on the ridge</span></div></div>
+          <div class="nearby-item"><span class="ses-icon ses-icon-md"><svg><use href="#icon-winery"/></svg></span><div><strong>Seneca Lake Wine Trail</strong><span>Tasting rooms and live music minutes up Route 414</span></div></div>
+          <div class="nearby-item"><span class="ses-icon ses-icon-md"><svg><use href="#icon-restaurant"/></svg></span><div><strong>Stonecat Cafe</strong><span>Farm-to-table dinners and pub nights just up the road in Hector</span></div></div>
+          <div class="nearby-item"><span class="ses-icon ses-icon-md"><svg><use href="#icon-brewery"/></svg></span><div><strong>Lucky Hare Brewing</strong><span>Craft beer with lake views, a short drive from the park</span></div></div>
+          <div class="nearby-item"><span class="ses-icon ses-icon-md"><svg><use href="#icon-hike"/></svg></span><div><strong>Watkins Glen State Park</strong><span>The famous gorge trail and 19 waterfalls to the south</span></div></div>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- KEEP EXPLORING -->
+  <div class="keep-exploring">
+    <div class="keep-exploring-inner">
+      <p class="section-label">While You're Here</p>
+      <h2 class="section-title">Explore South East Seneca</h2>
+      <p style="color:#3a4f54;font-size:0.95rem;margin:0.5rem 0 0;">Everything you need for an exceptional Finger Lakes stay — minutes from Smith Memorial Park.</p>
+      <div class="keep-exploring-grid">
+        <a href="https://southeastseneca.github.io/Stonecat-cafe/" target="_top" class="ke-card"><div class="ke-card-body"><div class="ke-label">Restaurant · Hector, NY</div><div class="ke-title">Stonecat Cafe</div><p class="ke-desc">Farm-to-table organic cuisine since 1999 — pub nights, live music, and sunset views over Seneca Lake.</p><div class="ke-arrow">Explore →</div></div></a>
+        <a href="https://southeastseneca.github.io/Lucky-Hare-Listing/" target="_top" class="ke-card"><div class="ke-card-body"><div class="ke-label">Brewery · Hector, NY</div><div class="ke-title">Lucky Hare Brewing</div><p class="ke-desc">Craft beer taproom with lake views, Babe's Burgers on-site, and weekly live music all summer long.</p><div class="ke-arrow">Explore →</div></div></a>
+        <a href="https://southeastseneca.github.io/Red-Newt-Cellars/" target="_top" class="ke-card"><div class="ke-card-body"><div class="ke-label">Winery · Hector, NY</div><div class="ke-title">Red Newt Cellars</div><p class="ke-desc">Preeminent Finger Lakes Riesling since 1998, with a farm-to-table bistro and single-vineyard lineup.</p><div class="ke-arrow">Explore →</div></div></a>
+        <a href="https://southeastseneca.com" target="_top" class="ke-card ke-card-dark"><div class="ke-card-body" style="padding-top:1.75rem;"><span class="ke-icon">🗺️</span><div class="ke-label">Full Directory</div><div class="ke-title">South East Seneca</div><p class="ke-desc">Wineries, breweries, distilleries, restaurants, and experiences across the east shore of Seneca Lake.</p><div class="ke-arrow">Visit southeastseneca.com →</div></div></a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="page-footer">
+    <p><strong>Smith Memorial Park</strong> &nbsp;·&nbsp; 5303 Park Avenue, Hector, NY 14841 &nbsp;·&nbsp; <a href="tel:+16075464467">(607) 546-4467</a> &nbsp;·&nbsp; A Town of Hector park &nbsp;·&nbsp; Part of <a href="https://southeastseneca.com">South East Seneca</a></p>
+    <p style="margin-top:0.4rem;">© 2026 South East Seneca Lake Tourism. All rights reserved.</p>
+  </footer>
+  <script>function sendHeight(){var h=document.documentElement.scrollHeight||document.body.scrollHeight;window.parent.postMessage({iframeHeight:h},"*");}window.addEventListener("load",sendHeight);window.addEventListener("resize",sendHeight);setTimeout(sendHeight,500);setTimeout(sendHeight,1500);setTimeout(sendHeight,3000);</script>
+</body>
+</html>
